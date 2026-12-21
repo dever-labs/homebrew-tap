@@ -23,6 +23,7 @@ brew install --cask <cask>
 |---|---|
 | [`postly`](Casks/postly.rb) | API client for developers — with native Backstage, GitHub, and GitLab integration |
 | [`mockly`](Casks/mockly.rb) | Mock server for HTTP, gRPC, Redis, Kafka, and 17 other protocols |
+| [`snaply`](Casks/snaply.rb) | Snap windows into custom zones by dragging or with shortcuts |
 
 ## About
 
