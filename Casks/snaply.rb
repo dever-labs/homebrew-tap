@@ -1,6 +1,6 @@
 cask "snaply" do
-  version "0.3.0"
-  sha256 "4da2b9ec68e712a509dc01f5ac9257effd68a2c3087ddba82940bf84c361b53d"
+  version "0.3.1"
+  sha256 "df8a08e777ed9f58f00130fbe4ea3a7a864cb4a6b29ecd43b942f93acec5ab6d"
 
   url "https://github.com/dever-labs/snaply/releases/download/v#{version}/Snaply-#{version}.zip"
   name "Snaply"
